@@ -5,6 +5,8 @@ outputs and made some changes. Each item below says who caught the problem.
 
 ## Where the AI got something wrong
 
+## You can also check the file in eval/nursing_fix.md in that two or three improvement i am done.
+
 ### 1. A medical question was treated as simple
 **Question:** "Can I drink cold brew while nursing?"
 
@@ -42,7 +44,7 @@ below the baseline's 12/15, even though it was much cheaper.
 **Fix:** extra prompt rules, then a full re-run. The final score is 14/15.
 **Lesson:** passing tests does not mean the answers are good. Re-run and re-grade after every prompt change.
 
-### Also found by Claude while building
+### Also found this Problem.
 - "Where is my coffee sourced from?" got the "share your order number" reply, because the order-status
   shortcut was too greedy.
 
