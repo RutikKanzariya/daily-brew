@@ -1,0 +1,39 @@
+- id: kb-006
+  topic: products
+  text: Daily Brew Classic Cold Brew comes as a 200 ml x 6 pack. Price ₹540 (MRP ₹600). Ingredients are water and coffee, with no added sugar.
+- id: kb-007
+  topic: products
+  text: Daily Brew Hazelnut Cold Brew comes as a 200 ml x 6 pack priced ₹594. It has natural hazelnut flavour and no added sugar.
+- id: kb-008
+  topic: products
+  text: Daily Brew coffee beans come in a 250 g bag priced ₹399. They are medium roast Arabica from Chikmagalur and are sold as whole beans.
+- id: kb-009
+  topic: products
+  text: Daily Brew instant coffee comes in a 100 g jar priced ₹249. Mix 1 teaspoon (about 2 g) in 150 ml of hot water or milk.
+- id: kb-010
+  topic: brewing
+  text: Grind size for Daily Brew beans depends on the method. Use coarse for French press and cold brew, medium for pour-over, and fine for moka pot.
+- id: kb-011
+  topic: brewing
+  text: Serve Daily Brew ready-to-drink cold brew chilled over ice. Drink it black or mix it 1:1 with milk. Shake the bottle before opening.
+- id: kb-012
+  topic: storage
+  text: Unopened Daily Brew cold brew bottles keep for 90 days from manufacture when refrigerated. The best-before date is printed on the bottle.
+- id: kb-013
+  topic: offers
+  text: Use code BREW15 for flat 15% off orders above ₹499. Valid from 1 December 2026 to 31 December 2026. One use per customer.
+- id: kb-014
+  topic: offers
+  text: Shipping is free on orders above ₹499. Orders of ₹499 or less pay a ₹49 shipping fee.
+- id: kb-015
+  topic: orders
+  text: For damaged, leaking or wrong items, share the order number and a photo within 48 hours of delivery. The support team will arrange a replacement or refund.
+- id: kb-016
+  topic: orders
+  text: Orders can be cancelled only before they are shipped. Approved refunds reach the original payment method in 5–7 business days.
+- id: kb-017
+  topic: orders
+  text: Daily Brew accepts UPI, credit and debit cards, and net banking. Cash on delivery is available on orders up to ₹1,500.
+- id: kb-018
+  topic: caffeine
+  text: Daily Brew does not currently sell a decaf product. A 200 ml cold brew has more caffeine than a cup of our instant coffee.

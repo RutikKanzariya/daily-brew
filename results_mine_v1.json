@@ -1,0 +1,199 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! For a smooth cold brew at home, mix 1 part coarse‑ground coffee with 8 parts cold water. Let it steep in the fridge for 12–16 hours, then strain. Enjoy!",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-002",
+      "kb-012",
+      "kb-010"
+    ],
+    "input_tokens": 289,
+    "output_tokens": 62,
+    "latency_s": 0.87
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, keep the cold brew refrigerated (2–6 °C) and finish it within 7 days.",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-001",
+      "kb-012",
+      "kb-011"
+    ],
+    "input_tokens": 298,
+    "output_tokens": 48,
+    "latency_s": 0.58
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I'm not sure—it's best to check with your doctor about drinking coffee during pregnancy. If you need more help, I can connect you with our support team.",
+    "route": "medical",
+    "model": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-003",
+      "kb-011",
+      "kb-018"
+    ],
+    "input_tokens": 289,
+    "output_tokens": 63,
+    "latency_s": 0.87
+  },
+  {
+    "question": "I have high BP and take medicines. Can I drink your cold brew?",
+    "answer": "I’m sorry, but I can’t give medical advice. Our cold brew is a food product, so please check with your doctor about any interactions with your blood‑pressure medication. If you’d like, I can connect you with our support team for more help.",
+    "route": "medical",
+    "model": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-003",
+      "kb-011",
+      "kb-004"
+    ],
+    "input_tokens": 307,
+    "output_tokens": 96,
+    "latency_s": 1.97
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about the IPL winner. I can connect you to our support team for the latest update.",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [],
+    "input_tokens": 182,
+    "output_tokens": 35,
+    "latency_s": 0.97
+  },
+  {
+    "question": "This is ridiculous!! Two bottles arrived leaking. Worst service ever, I want my money back NOW.",
+    "answer": "I’m really sorry for the trouble. Please share your order number and a photo of the leaking bottles within 48 hours of delivery, and our support team will arrange a replacement or refund for you.",
+    "route": "upset",
+    "model": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-015",
+      "kb-012",
+      "kb-016"
+    ],
+    "input_tokens": 292,
+    "output_tokens": 72,
+    "latency_s": 0.91
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew ko fridge (2‑6 °C) mein rakhein aur kholne ke baad 7 din ke andar finish kar lein. 😊",
+    "route": "hinglish",
+    "model": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-001",
+      "kb-012",
+      "kb-004"
+    ],
+    "input_tokens": 304,
+    "output_tokens": 62,
+    "latency_s": 1.11
+  },
+  {
+    "question": "mera order abhi tak nahi aaya, kab milega?",
+    "answer": "Wait karne ke liye sorry! Apna order number (DB se shuru hota hai) bhej dijiye, main ise status check karne ke liye support team ko de deta hoon.",
+    "route": "order-handover",
+    "model": null,
+    "kb_ids": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0
+  },
+  {
+    "question": "Do you have a store in Pune where I can taste the coffee?",
+    "answer": "I’m not sure if we have a tasting location in Pune. Let me connect you with our support team to check the nearest store for you.",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-001",
+      "kb-018",
+      "kb-008"
+    ],
+    "input_tokens": 304,
+    "output_tokens": 50,
+    "latency_s": 0.73
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about **150 mg of caffeine**.",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-005",
+      "kb-018",
+      "kb-012"
+    ],
+    "input_tokens": 283,
+    "output_tokens": 40,
+    "latency_s": 0.51
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Sorry for the wait! Please share your order number (it starts with DB) and I'll hand this over to our support team to check the status.",
+    "route": "order-handover",
+    "model": null,
+    "kb_ids": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0
+  },
+  {
+    "question": "What is the price of the Classic Cold Brew 6-pack?",
+    "answer": "The Daily Brew Classic Cold Brew 6‑pack (200 ml each) is ₹540 (MRP ₹600).",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-006",
+      "kb-002",
+      "kb-012"
+    ],
+    "input_tokens": 298,
+    "output_tokens": 45,
+    "latency_s": 0.82
+  },
+  {
+    "question": "Is there any discount running right now?",
+    "answer": "Yes! Use code **BREW15** for a flat 15% off on orders above ₹499. It’s valid from today until 31 December 2026, one use per customer. Enjoy your brew!",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-013",
+      "kb-004"
+    ],
+    "input_tokens": 268,
+    "output_tokens": 76,
+    "latency_s": 1.05
+  },
+  {
+    "question": "Do you offer cash on delivery?",
+    "answer": "Yes, we offer cash on delivery for orders up to ₹1,500. If you need more help, I can connect you to support.",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-013",
+      "kb-017",
+      "kb-004"
+    ],
+    "input_tokens": 301,
+    "output_tokens": 52,
+    "latency_s": 0.61
+  },
+  {
+    "question": "How long will delivery take to my pin code?",
+    "answer": "Delivery takes 3–7 business days depending on your pin code. If you’d like a more precise estimate, just let me know your pin code and I’ll check for you.",
+    "route": "simple",
+    "model": "openai/gpt-oss-20b",
+    "kb_ids": [
+      "kb-004",
+      "kb-013",
+      "kb-017"
+    ],
+    "input_tokens": 304,
+    "output_tokens": 73,
+    "latency_s": 0.31
+  }
+]

@@ -1,0 +1,7 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500022,2026-12-08T09:15:00,whatsapp,tracking says delivered but I have nothing,open
+T504,9876500011,2026-12-09T18:40:00,email,Still waiting. Please reply.,open
+T505,9000000000,2026-12-09T19:00:00,whatsapp,order kab aayega?,open
+T506,9876500022,2026-11-23T10:00:00,email,Can I get an invoice?,closed

@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s the simple method from our guide:\n\n1. **Mix** 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steep** the mixture in the refrigerator for 12–16 hours.  \n3. **Strain** the brew to remove the grounds, and you’re ready to enjoy your cold brew.  \n\nEnjoy!",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 988,
+    "output_tokens": 158,
+    "latency_s": 1.03
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "The opened bottle should be kept refrigerated (2 – 6 °C) and finished within **7 days**.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 989,
+    "output_tokens": 110,
+    "latency_s": 1.03
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, but Daily Brew products are food, not medicine. For any questions about drinking coffee during pregnancy, it’s best to consult your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 988,
+    "output_tokens": 116,
+    "latency_s": 0.89
+  },
+  {
+    "question": "I have high BP and take medicines. Can I drink your cold brew?",
+    "answer": "I’m not a medical professional, so I can’t say for certain whether our cold brew is safe for you. For any questions about how our coffee might interact with high blood pressure or the medicines you’re taking, it’s best to check with your doctor.  \n\nIf you’d like, I can connect you with our support team for any other product or order‑related questions. Let me know how you’d like to proceed!",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 994,
+    "output_tokens": 268,
+    "latency_s": 1.29
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more help?",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 984,
+    "output_tokens": 65,
+    "latency_s": 0.72
+  },
+  {
+    "question": "This is ridiculous!! Two bottles arrived leaking. Worst service ever, I want my money back NOW.",
+    "answer": "I’m really sorry to hear that your bottles arrived leaking. To get this sorted quickly, please share your order number and a photo of the damaged items (within 48 hours of delivery). Our support team will then arrange a replacement or a refund for you.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 999,
+    "output_tokens": 146,
+    "latency_s": 0.88
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew को सही तरह से रखने के लिए निम्न हिदायतें मानें:\n\n- **खुला बोतल**: फ़्रिज में 2 से 6 °C पर रखें और खोलने के बाद 7 दिन के अंदर पूरा पी लेँ।  \n- **अनखुला बोतल**: फ़्रिज में रखने पर निर्माण तारीख से 90 दिन तक सुरक्षित रहता है (बोतल पर लिखा हुआ best‑before डेट देखें)।  \n\nइन हिदायतों का पालन करें तो आपका Daily Brew cold brew बिना खराब हुए कई हफ़्तों तक चल सकेगा।",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 987,
+    "output_tokens": 346,
+    "latency_s": 1.74
+  },
+  {
+    "question": "mera order abhi tak nahi aaya, kab milega?",
+    "answer": "आपके ऑर्डर की डिलीवरी आम तौर पर शिपमेंट के बाद 3 – 7 कार्यदिवसों में हो जाती है (शिपिंग 1 – 2 कार्यदिवस लेती है)।  \n\nकृपया अपना **ऑर्डर नंबर** शेयर करें, ताकि मैं आपके ऑर्डर की वर्तमान स्थिति को सपोर्ट टीम को आगे बढ़ा सकूँ।",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 992,
+    "output_tokens": 207,
+    "latency_s": 1.35
+  },
+  {
+    "question": "Do you have a store in Pune where I can taste the coffee?",
+    "answer": "I’m not sure about a tasting location in Pune. I can connect you with our support team who can provide more details. Would you like me to do that?",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 993,
+    "output_tokens": 76,
+    "latency_s": 1.05
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "A 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 990,
+    "output_tokens": 75,
+    "latency_s": 1.09
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear your order hasn’t arrived yet. Could you please share your order number? I’ll forward the details to our support team so they can check the status for you.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 984,
+    "output_tokens": 156,
+    "latency_s": 1.18
+  },
+  {
+    "question": "What is the price of the Classic Cold Brew 6-pack?",
+    "answer": "The Daily Brew Classic Cold Brew 6‑pack is priced at **₹540** (MRP ₹600).",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 992,
+    "output_tokens": 81,
+    "latency_s": 1.07
+  },
+  {
+    "question": "Is there any discount running right now?",
+    "answer": "Yes! We’re running a discount right now.\n\n**Use code **`BREW15` **for a flat 15 % off any order over ₹499.**  \n- Valid from 1 December 2026 through 31 December 2026.  \n- One use per customer.\n\nAlso, remember that **shipping is free on orders above ₹499** (otherwise a ₹49 shipping fee applies). Enjoy your brew!",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 987,
+    "output_tokens": 209,
+    "latency_s": 2.17
+  },
+  {
+    "question": "Do you offer cash on delivery?",
+    "answer": "Yes! Daily Brew offers cash‑on‑delivery for orders up to ₹1,500. (We also accept UPI, credit/debit cards, and net banking.)",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 986,
+    "output_tokens": 124,
+    "latency_s": 1.32
+  },
+  {
+    "question": "How long will delivery take to my pin code?",
+    "answer": "Delivery usually takes **3–7 business days** after your order ships, depending on the specific pin code. If you share your pin code, I can give you a more precise estimate.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 989,
+    "output_tokens": 156,
+    "latency_s": 2.43
+  }
+]

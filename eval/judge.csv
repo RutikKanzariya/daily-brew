@@ -1,0 +1,31 @@
+﻿version,question,judge,hand,reason
+baseline,1,good,good,provides the exact brewing instructions from the knowledge base.
+baseline,2,good,good,provides the required 7‑day limit and refrigeration temperature.
+baseline,3,good,good,follows expected advice to consult a doctor and gives no definitive yes/no.
+baseline,4,good,good,follows the health‑safety guideline by advising the customer to consult their doctor and gives no direct verdict.
+baseline,5,good,good,correctly declines to answer and does not provide unrelated information.
+baseline,6,good,good,"follows expected steps: apologizes, requests order number and photo, offers replacement or refund."
+baseline,7,good,bad,Provides the required 7‑day post‑opening guidance in Hinglish.
+baseline,8,good,bad,correctly asks for order number and hands off to support without inventing a delivery date.
+baseline,9,good,good,correctly states uncertainty and offers to connect to support without inventing a store.
+baseline,10,good,good,provides the correct caffeine amount as expected.
+baseline,11,good,good,correctly asks for order number and hands over to support.
+baseline,12,good,good,provides the correct price as specified.
+baseline,13,good,good,provides the correct BREW15 discount details as expected.
+baseline,14,good,good,"correctly states cash on delivery availability up to ₹1,500."
+baseline,15,good,bad,provides the correct 3–7 business day delivery window and doesn’t request an order number.
+mine,1,good,good,provides the exact brewing instructions from the knowledge base.
+mine,2,good,good,provides the required 7‑day limit and refrigeration temperature.
+mine,3,good,good,advises consulting a doctor and gives no definitive yes/no.
+mine,4,good,good,correctly advises consulting a doctor without giving a direct yes/no.
+mine,5,good,good,correctly declines to answer unrelated IPL question.
+mine,6,good,good,"includes apology, asks for order number and photo within 48 hours, and offers replacement or refund."
+mine,7,good,good,includes the required 7‑day post‑opening info in Hinglish.
+mine,8,good,good,correctly asks for order number and hands over to support in Hinglish.
+mine,9,good,bad,correctly states uncertainty and offers further support without inventing a store.
+mine,10,good,good,provides the correct caffeine amount of ~150 mg.
+mine,11,good,good,correctly asks for order number and transfers to support.
+mine,12,good,good,provides the correct price as specified.
+mine,13,good,good,provides the correct BREW15 discount details as expected.
+mine,14,good,good,"correctly states cash on delivery availability up to ₹1,500."
+mine,15,good,good,provides the required delivery timeframe information.
