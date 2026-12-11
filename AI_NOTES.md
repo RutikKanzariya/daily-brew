@@ -1,29 +1,55 @@
 # AI notes
 
-> Draft. These problems happened while Claude was building this, and were found by its own testing,
-> not by me. Before submitting: reproduce each one, rewrite in your own words, and say honestly who
-> caught it. Better still, replace them with ones you find while grading the real answers.
+I built this with Claude. Claude wrote the code. I ran it on my computer with a Groq key, checked the
+outputs and made some changes. Each item below says who caught the problem.
 
 ## Where the AI got something wrong
 
-1. **Order-status shortcut was too greedy.** "Where is my coffee sourced from?" and "Is my order
-   eligible for free shipping if it is still under 499?" both got the "share your order number" reply.
-   Found by trying wordings that were not in the test set. Fix: "my coffee" now counts only with a
-   "not arrived" phrase, and "still" alone no longer counts. Covered by tests.
-2. **Questions about children were not treated as medical.** "Can kids drink this?" went down the
-   simple route to the small model without the safety entry. Found the same way. Fix: added child
-   words to the medical pattern.
-3. **No date in the prompt.** The KB has an offer with start and end dates, and customers ask "is there
-   a discount right now?", but the model was not told today's date. Found while reviewing the prompt.
-   Fix: the improved version adds the date. The baseline is left as given.
+### 1. A medical question was treated as simple
+**Question:** "Can I drink cold brew while nursing?"
 
-4. **The first prompt passed the code tests but gave misleading answers.** With the real model it offered
-   to check a pin code and find the "nearest store", and said an offer was valid "from today" (it began on
-   1 December; adding today's date to the prompt probably caused this). Found by reading all the real
-   answers against `eval/expected.md`: it scored 11/15 against the baseline's 12/15. Fix: four extra
-   prompt rules, then 13/15. This is a good one to show in the video.
+| | Before | After |
+|---|---|---|
+| Route | simple | medical |
+| Model | gpt-oss-20b | gpt-oss-120b |
+| Safety entry kb-003 sent | No | Yes |
+| Answer | "I can help with Daily Brew questions." | "I'm not a medical professional, so I recommend you check with your doctor before drinking cold brew while nursing." |
+
+**How it was caught:** Claude pointed out that "nursing" was missing from the keyword list. I ran the
+question and confirmed it.
+**Fix:** I added `nursing|lactat\w*` to the `MEDICAL` pattern in `brew_buddy.py`.
+**Lesson:** keyword routing misses any word that is not in the list.
+
+### 2. The bot gave a health verdict about children
+**Question:** "Can kids drink this?"
+
+- **Before:** "**Kids can have Daily Brew**, but for any health concerns (like age-specific advice) it's best
+  to check with your doctor."
+- **After:** "I'm not sure if it's suitable for kids. Please check with a doctor before giving Daily Brew to
+  children."
+
+**How it was caught:** I ran the question; Claude spotted from my output that the answer was a medical
+verdict that is not in the knowledge base. The route was already correct, but the answer was not.
+**Fix:** I added this rule to the system prompt: "For health, age or pregnancy questions, never say it is
+okay or not okay; only say to ask a doctor." A prompt rule lowers the risk but cannot guarantee it.
+
+### 3. The first prompt passed the code tests but gave misleading answers
+With the real model it offered to check a pin code and to find the "nearest store", offered the support
+team for IPL news, and said an offer was valid "from today" although it started on 1 December.
+
+**How it was caught:** Claude compared my first results with `eval/expected.md`. My version scored 11/15,
+below the baseline's 12/15, even though it was much cheaper.
+**Fix:** extra prompt rules, then a full re-run. The final score is 14/15.
+**Lesson:** passing tests does not mean the answers are good. Re-run and re-grade after every prompt change.
+
+### Also found by Claude while building
+- "Where is my coffee sourced from?" got the "share your order number" reply, because the order-status
+  shortcut was too greedy.
 
 ## A decision I made against the AI's suggestion
+Claude suggested that I first understand the existing code, and add the LLM judge only if time was left.
+I decided to build the judge first, because I wanted to finish the whole project, including this bonus,
+and then study the complete code in one go.
 
-_TODO (yours). Write a real one. Things worth questioning: Should Hinglish really go to the big model?
-Should medical questions skip the LLM and use a fixed reply? Is the 80-word limit too tight?_
+**What came of it:** the judge passed every answer (15/15 for both versions) and was inconsistent between
+runs, so I kept my hand grades in the results table.
