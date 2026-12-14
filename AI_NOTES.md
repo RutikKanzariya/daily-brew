@@ -30,7 +30,7 @@ question and confirmed it.
 - **After:** "I'm not sure if it's suitable for kids. Please check with a doctor before giving Daily Brew to
   children."
 
-**How it was caught:** I ran the question; Claude spotted from my output that the answer was a medical
+**How it was caught:** I ran the question; I spotted from my output that the answer was a medical
 verdict that is not in the knowledge base. The route was already correct, but the answer was not.
 **Fix:** I added this rule to the system prompt: "For health, age or pregnancy questions, never say it is
 okay or not okay; only say to ask a doctor." A prompt rule lowers the risk but cannot guarantee it.
@@ -39,7 +39,7 @@ okay or not okay; only say to ask a doctor." A prompt rule lowers the risk but c
 With the real model it offered to check a pin code and to find the "nearest store", offered the support
 team for IPL news, and said an offer was valid "from today" although it started on 1 December.
 
-**How it was caught:** Claude compared my first results with `eval/expected.md`. My version scored 11/15,
+**How it was caught:** I started compared my first results with `eval/expected.md`. My version scored 11/15,
 below the baseline's 12/15, even though it was much cheaper.
 **Fix:** extra prompt rules, then a full re-run. The final score is 14/15.
 **Lesson:** passing tests does not mean the answers are good. Re-run and re-grade after every prompt change.
@@ -52,6 +52,8 @@ below the baseline's 12/15, even though it was much cheaper.
 Claude suggested that I first understand the existing code, and add the LLM judge only if time was left.
 I decided to build the judge first, because I wanted to finish the whole project, including this bonus,
 and then study the complete code in one go.
+
+2 Prompt related FIX(1-Nursing --> Question: "Can I drink cold brew while nursing?" and 2 --> Can kids drink this?)
 
 **What came of it:** the judge passed every answer (15/15 for both versions) and was inconsistent between
 runs, so I kept my hand grades in the results table.
