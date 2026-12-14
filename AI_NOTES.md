@@ -1,6 +1,6 @@
 # AI notes
 
-I built this with Claude. Claude wrote the code. I ran it on my computer with a Groq key, checked the
+I built this with Claude. Claude Used as a AI Tools for Faster Development, and Used Groq API key, checked the
 outputs and made some changes. Each item below says who caught the problem.
 
 ## Where the AI got something wrong
